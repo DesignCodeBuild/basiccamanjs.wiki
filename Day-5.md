@@ -5,13 +5,13 @@ It's easy to style buttons that are written like, `<button>click me</button>`. A
 But what if you want to style the form buttons? It's a little more complicated because you can't target `<form> <input>`. So, we have to do a workaround. Basically, we make the `input` invisible with opacity:0 and create a dummy `<div>` under it that looks like a button.
 
 Adjust your form code to look like this:
-`<form action="filters.php" method="post" enctype="multipart/form-data"> . 
-     <div id="uploadbtn"> . 
-      <input type="file" name="fileToUpload" id="fileToUpload"> . 
-      <div class="uploadlabel">Upload Image</div> . 
-    </div> . 
-    <!--input type="submit" value="Upload Image" name="submit" /--> . 
-  </form> . 
+`<form action="filters.php" method="post" enctype="multipart/form-data"> 
+     <div id="uploadbtn">  
+      <input type="file" name="fileToUpload" id="fileToUpload"> 
+      <div class="uploadlabel">Upload Image</div> 
+    </div> 
+    <!--input type="submit" value="Upload Image" name="submit" /--> 
+  </form> 
 `
 
 
@@ -28,7 +28,7 @@ Add this to the bottom of the page where you want your background image to appea
 
 Add this to your CSS:
 
-`.full-screen-background-image { . 
+`.full-screen-background-image { 
     display: block;  
     min-width: 1920px;  
     height: 1200px;  
@@ -37,4 +37,4 @@ Add this to your CSS:
     right: 0; 
     margin: 0 auto;  
     z-index: -1;  
-} . `
+} `
